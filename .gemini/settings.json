@@ -25,7 +25,16 @@
       ]
     },
     "nano-banana": {
-      "command": "mcp-gemini-go"
+      "command": "mcp-gemini-go",
+      "env": {
+        "PROJECT_ID": "${GCP_PROJECT_NANO_BANANA}"
+      }
+    },
+    "github": {
+      "httpUrl": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "${GITHUB_PAT}"
+      }
     }
   },
   "privacy": {
